@@ -458,13 +458,13 @@ PAGES += [{'slug': 'websites-for-accountants-leeds',
   'related': ['website-design-leeds', 'social-media-marketing-leeds', 'website-chatbot']},
  {'slug': 'work-help-u-property',
   'title': 'Help U Property Website | Our Work | Sonnatt.ai',
-  'desc': 'How Sonnatt.ai built the website for Help U Property, a Leeds property maintenance company selling to letting agents and landlords on '
-          'subscription.',
-  'crumb': 'Case study: Help U Property',
+  'desc': 'How Sonnatt.ai built the website for Help U Property, a new Leeds property maintenance company that our founder also owns.',
+  'crumb': 'Our own work: Help U Property',
   'eyebrow': 'Our work · Property maintenance · Leeds',
   'h1': 'A subscription website for Help U Property',
-  'lede': 'Help U Property keeps rented homes across Leeds safe and compliant. We built them a website that explains their subscription service to '
-          'agents and owners, keeps the emergency line one tap away and turns visits into demo bookings.',
+  'lede': 'Help U Property is a new Leeds property maintenance company. Sonnatt.ai’s founder, Sonnatt.ai, owns it too, so this is our own '
+          'work rather than a client’s. The site explains the subscription service, keeps the emergency line one tap away and makes it easy to '
+          'book a demo.',
   'service': None,
   'kind': 'work',
   'og': '/media/work-helpuproperty-desktop.jpg',
@@ -479,7 +479,7 @@ PAGES += [{'slug': 'websites-for-accountants-leeds',
                 'a phone, with the emergency number pinned to the top" loading="lazy"><figcaption>On a phone</figcaption></figure>\n'
                 '</div></div></section>\n'
                 '<section class="block"><div class="wrap"><dl class="cs-facts">\n'
-                '<div><dt>Client</dt><dd>Help U Property, Leeds</dd></div>\n'
+                '<div><dt>Business</dt><dd>Help U Property, Leeds (our founder’s own company)</dd></div>\n'
                 '<div><dt>Sector</dt><dd>Property maintenance for letting agents and landlords</dd></div>\n'
                 '<div><dt>What we built</dt><dd>Website, chatbot, client portal entry, pricing and demo booking</dd></div>\n'
                 '<div><dt>Live site</dt><dd><a href="https://www.helpuproperty.co.uk" rel="noopener" '
@@ -507,9 +507,9 @@ PAGES += [{'slug': 'websites-for-accountants-leeds',
                 '<div class="card"><h3>Built to be found</h3><p>Service sections for every trade, an FAQ, Leeds areas covered and a prompt for '
                 'customers to leave a Google review.</p></div>\n'
                 '</div></div></section>\n'
-                '<section class="block"><div class="wrap"><h2>What happens next</h2><div class="prose">\n'
-                '<p>Help U Property joined our monthly plan in October 2026, which covers hosting, '
-                "updates, social media and marketing. We'll add results here once there are a few months of real numbers to share.</p>\n"
+                '<section class="block"><div class="wrap"><h2>Where it is now</h2><div class="prose">\n'
+                '<p>Help U Property was set up in 2026 and is just getting started, so there are no results to show yet. We’ll add real numbers here '
+                'once there are some.</p>\n'
                 '</div></div></section>\n')],
   'faq': [],
   'related': ['website-design-leeds', 'websites-for-letting-agents-leeds', 'website-chatbot']}]
