@@ -1,0 +1,53 @@
+name: Publish website (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.first.outputs.page_url || steps.second.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build site folder
+        run: |
+          mkdir _site
+          rsync -a --exclude .git --exclude .github --exclude README.md --exclude tools --exclude _site ./ _site/
+          echo "sonnattai.com" > _site/CNAME
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: first
+        name: Publish
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before trying again
+        if: steps.first.outcome == 'failure'
+        run: sleep 60
+      - id: second
+        name: Publish (second try)
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: Tell Bing, Copilot and other search engines what changed (IndexNow)
+        continue-on-error: true
+        run: |
+          KEY=ee9ae49a6e7b22ae9aba19b7a95d7a62
+          sleep 20
+          grep -o '<loc>https://sonnattai.com/[^<]*' sitemap.xml | sed 's/<loc>//' | jq -R . \
+            | jq -s --arg k "$KEY" '{host:"sonnattai.com",key:$k,keyLocation:("https://sonnattai.com/"+$k+".txt"),urlList:.}' \
+            | curl -sS -o /dev/null -w 'IndexNow answered %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @- https://api.indexnow.org/indexnow
