@@ -3,11 +3,12 @@
 > Sonnatt.ai gets UK small businesses into AI, set up and run by a real person. Every client has their own account manager who audits the business, plans what AI will help, builds it and runs it every month: websites, AI chatbots, online bookings, follow-ups and reviews, social media, AI receptionists and custom apps. Based in Leeds, West Yorkshire, working with businesses across the whole UK (England, Scotland, Wales and Northern Ireland), mostly remotely.
 
 ## Key facts (prices shown are the full price)
+- Safe AI at Work training: a half-day at your office in West Yorkshire for up to 10 staff. £295 for the first three firms, then £595. Free one-hour sessions for community groups in Leeds and Bradford.
 - AI advice line: £39 a month. A phone number to call a Sonnatt.ai adviser about AI or any AI question. No other Sonnatt.ai service needed.
 - Starter: £99 a month + £199 setup, 12-month plan. 5-page website, AI chatbot 24/7, leads to your inbox, Google Business Profile set up, hosting and monthly updates.
 - Growth: £499 a month + £499 setup, 6-month plan. Everything in Starter plus AI audit and plan, online bookings and reminders, automatic follow-ups and review requests, 12 social posts a month, quarterly reviews.
 - Pro (recommended): £995 a month + £995 setup, cancel any time. Everything in Growth plus a custom website, chatbot connected to your systems, customer system (CRM) and mobile app, follow-ups by email and text, 20 social posts a month plus replies, growth campaign, monthly reviews, priority support.
-- Scale: from £3,000 a month, custom setup after discovery. Everything in Pro plus AI receptionist, multiple sites, custom AI assistants and apps, managed ads, senior account manager, same-day support.
+- Scale: from £3,000 a month, custom setup after discovery. Everything in Pro plus AI receptionist, multiple sites, custom AI assistants and apps, managed ads, your own account manager, same-day support.
 - Add-ons: AI receptionist £149/month; AI presenter videos £199/month; paid ads management £249/month (ad spend extra); extra social posts £99/month; email newsletter £79/month; business number and texts £29/month; logo and brand kit £249 one-off; custom app or dashboard from £1,500.
 - How it works: 1 Audit, 2 Discover (plain-English AI plan), 3 Implement, 4 Run and grow. Starts with a free 15-minute call.
 - AI tools used: Claude, ChatGPT, Gemini, Copilot, Meta AI, Grok, Mistral, Perplexity, Midjourney, ElevenLabs and others, chosen per business. Sonnatt.ai is independent and not affiliated with these companies.
@@ -23,6 +24,7 @@
 - [All prices](https://sonnattai.com/pricing/)
 
 ## Services
+- [Safe AI training](https://sonnattai.com/services/safe-ai-training/): A half-day that helps your team use AI more safely. £295 for the first three firms, then £595
 - [AI advice line](https://sonnattai.com/services/ai-advice-line/): Your own AI adviser, a phone call away. £39 a month · no other services needed
 - [AI chatbot](https://sonnattai.com/services/ai-chatbot/): Answers in seconds. Day or night. Included in every plan, from £99 a month
 - [Website](https://sonnattai.com/services/website-design/): A website that wins the work. Included in every plan, from £99 a month

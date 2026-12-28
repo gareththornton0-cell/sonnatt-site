@@ -455,7 +455,7 @@
         <div class="card">
           <h3>Target order</h3>
           <ol class="plain-ol">
-            <li><b>Property</b> – Help U Property live; Pass the Keys and Premier Housing to land</li>
+            <li><b>Property</b> – Pass the Keys and Premier Housing to land (Help U Property is our own company)</li>
             <li><b>Professional services</b> – accountants, solicitors, financial advisers</li>
             <li><b>Healthcare / clinics</b> – dentists, vets, physios, opticians</li>
             <li><b>Hospitality</b> – restaurants, salons, gyms</li>
@@ -682,7 +682,7 @@
         <ul class="plain-ul">
           <li>Personalise the sector wording and add one specific observation about their online presence every time. Generic reads as spam.</li>
           <li>Never send Email 2 or 3 if they've replied at all, even "not interested". Respect it and take them out of active outreach.</li>
-          <li>The Help U Property case study is live at sonnattai.com/work-help-u-property/. Tick "We have a case study" above and Email 1 links to it.</li>
+          <li>The Help U Property page is live at sonnattai.com/work-help-u-property/. It is your own company, so never call it a client. Tick the box above and Email 1 links to it.</li>
           <li>Each email links to the website page for the prospect's sector (clinics, trades, accountants, salons and gyms, letting agents), picked from their tracker vertical. Check the link before sending.</li>
           <li>Send plain text from your normal inbox, a few a day, not designed newsletter-style emails in bulk. Plain, personal emails get more replies and stay out of spam.</li>
           <li>Log every send and reply in the Outreach Tracker's Status and Last Contact columns.</li>
@@ -697,7 +697,7 @@
       <div class="card unblock">
         <div class="phase-tag">Current rule</div>
         <h3 style="margin-top:10px;">No paid ad spend until the first case study exists</h3>
-        <p class="muted-p">Spending before proof burns money on an unproven pitch. Organic, social and outbound calls/emails start now; Google Ads start once the Help U Property case study is published.</p>
+        <p class="muted-p">Spending before proof burns money on an unproven pitch. Organic, social and outbound calls/emails start now; Google Ads start once a paying customer has agreed to be a case study.</p>
       </div>
 
       <div class="card">
@@ -1090,7 +1090,7 @@ a{color:var(--blue-bright)}
   // research, a corrected import, etc). Browsers that already saved a dashboard
   // to localStorage otherwise keep showing their old cached tracker forever,
   // even after this file is rebuilt and re-shipped — this forces a refresh.
-  const TRACKER_DATA_VERSION = 2;
+  const TRACKER_DATA_VERSION = 3;
   // Bump when the plan content (KPIs, steps, step-by-step, marketing) is rewritten.
   const CONTENT_VERSION = 3;
 
@@ -1201,10 +1201,8 @@ a{color:var(--blue-bright)}
         ]
       },
     ],
-    // Phone/email were added properly for the first time on 18 Sep 2026 — most of the
-    // original 16 property rows below were logged before that and still need a real
-    // phone/email looked up (left blank rather than guessed). Everything added after
-    // them has genuine, sourced contact data — see each row's notes for where it came from.
+    // Contacts are never kept in this file, because it is public. They load from the team
+    // database (tracker_rows) after login.
     tracker: [],
     // Client record schema (see renderClients/clientBlank): name, contact, email, phone,
     // plan, setupFee, mrr, status, code, startDate, nextReview, services[], notes.
@@ -1890,7 +1888,7 @@ a{color:var(--blue-bright)}
           <label>Suggested day/time<input class="p-in" data-k="when" value="${esc(p.when)}" placeholder="e.g. Tuesday at 10am"></label>
           <label>You are<select class="p-in" data-k="me"><option ${p.me !== 'Aaron' ? 'selected' : ''}>Sonnatt.ai</option><option ${p.me === 'Aaron' ? 'selected' : ''}>Aaron</option></select></label>
           <label>Your phone<input class="p-in" data-k="phone" value="${esc(p.phone)}" placeholder="your mobile"></label>
-          <label class="check"><input type="checkbox" class="p-cs" ${p.caseStudy ? 'checked' : ''}> We have a case study (Help U Property)</label>
+          <label class="check"><input type="checkbox" class="p-cs" ${p.caseStudy ? 'checked' : ''}> Mention the site I built for my own company (Help U Property)</label>
         </div>
       </div>`;
   }
@@ -1966,18 +1964,18 @@ a{color:var(--blue-bright)}
     ['"We already have someone / a web person / a system"', `"Totally get it, most people we talk to have something already. This isn't about ripping out what works. It's having one person own your whole online presence, so it's not split between three suppliers or sitting on your to-do list. Worth a free 15-minute call to show you exactly what it'd look like, no obligation?"`],
     ['"How do I know it actually works?"', `CASE_STUDY`],
     ['"Sounds expensive"', `"I hear that a lot upfront. Think of it against paying separately for a web designer, hosting, someone to run your socials and someone to manage your marketing. £995 a month covers all of it, with one person accountable for the lot. Happy to talk through the actual numbers for {company}."`],
-    ['"We\'re not really an AI / tech business"', `"You don't need to be. None of our clients are. They're property managers, clinics, accountants, trades. You deal with a real person; the AI is just how we get the work done quickly behind the scenes. You won't need to touch any of the technical side."`],
+    ['"We\'re not really an AI / tech business"', `"You don't need to be. You deal with me, a real person; the AI is just how I get the work done quickly behind the scenes. You won't need to touch any of the technical side."`],
     ['"Send me something in writing"', `"Of course, I'll send that over now. What's the best email for you?" (Send Email 1 straight after the call, same day.)`],
-    ['They mention multiple sites or locations (Scale)', `"For a single-site business like most of our clients, it's £995 and £995 a month, everything included. Given you're running [X locations/systems], this needs a bit more. Let's scope it properly and I'll come back with a fixed number, but you're looking at from £3,000 a month for something built to that scale."`],
+    ['They mention multiple sites or locations (Scale)', `"For a single-site business, it's £995 and £995 a month, everything included. Given you're running [X locations/systems], this needs a bit more. Let's scope it properly and I'll come back with a fixed number, but you're looking at from £3,000 a month for something built to that scale."`],
   ];
   function caseStudyReply(){
     return prospect().caseStudy
-      ? `"Fair question. We're running this for Help U Property in Leeds right now. Happy to send you the real numbers."`
+      ? `"Fair question. I'm new, so nobody has paid yet. I built the site for my own company, Help U Property in Leeds, and I can show you that today. Give me one of your jobs and I'll show you what I'd do, free, before you decide."`
       : `"Fair question. You can see it working right now: our own site, sonnattai.com, has the chatbot running, so try it yourself. And I'd rather show you than tell you, so can I walk you through exactly what we'd build and run for {company} on a quick call?"`;
   }
 
   const EMAILS = () => {
-    const cs = prospect().caseStudy ? `\n\nA recent project of ours, for a Leeds property maintenance company: https://sonnattai.com/work-help-u-property/` : '';
+    const cs = prospect().caseStudy ? `\n\nAn example of my work, for a property maintenance company I also own: https://sonnattai.com/work-help-u-property/` : '';
     return [
       {tag:'Email 1 · Initial outreach', when:'Day 0',
        subject:`A dedicated account manager for {company}'s online presence`,

@@ -173,6 +173,12 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://sonnattai.com/services/safe-ai-training/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://sonnattai.com/services/ai-advice-line/</loc>
     <lastmod>2026-10-25</lastmod>
     <changefreq>monthly</changefreq>
