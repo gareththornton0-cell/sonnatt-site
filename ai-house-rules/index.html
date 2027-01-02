@@ -104,7 +104,7 @@ body{background-image:radial-gradient(700px 520px at 8% 6%,var(--w1),transparent
 <div class="hr-grid">
 <form class="hr-form glass rim" id="hr" autocomplete="off" onsubmit="return false">
 <div class="field"><label for="hr-n">Your firm’s name</label><input id="hr-n" maxlength="60" placeholder="Example Lettings"></div>
-<div class="field"><label for="hr-t">What kind of firm?</label><select id="hr-t"><option value="gen">Any small firm</option><option value="let">Letting or managing agent</option><option value="acc">Accountant or bookkeeper</option><option value="rec">Recruiter</option><option value="care">Care provider</option><option value="trade">Trades and property maintenance</option></select></div>
+<div class="field"><label for="hr-t">What kind of firm?</label><select id="hr-t"><option value="gen">Any small firm</option><option value="let">Letting or managing agent</option><option value="acc">Accountant or bookkeeper</option><option value="rec">Recruiter</option><option value="care">Care provider</option><option value="char">Charity or community group</option><option value="trade">Trades and property maintenance</option></select></div>
 <fieldset><legend>Which AI tools can staff use?</legend><div class="hr-tools"><label><input type="checkbox" value="ChatGPT">ChatGPT</label><label><input type="checkbox" value="Copilot">Copilot</label><label><input type="checkbox" value="Gemini">Gemini</label><label><input type="checkbox" value="Claude">Claude</label></div></fieldset>
 <div class="field"><label for="hr-o">Any others? (optional)</label><input id="hr-o" maxlength="60"></div>
 <div class="field"><label for="hr-w">Who should staff ask or tell?</label><input id="hr-w" maxlength="40" placeholder="The office manager"></div>
@@ -238,6 +238,7 @@ let:['tenants’ and landlords’ names, contact details, addresses, references,
 acc:['clients’ names, tax, payroll or bank details, National Insurance numbers, passwords or ID documents','a client or a member of staff'],
 rec:['candidates’ CVs, contact details, ID or right-to-work documents, pay or health details','a candidate, a client or a member of staff'],
 care:['the names of people we support, care plans, medicines, health details or family contacts','a person we support or a member of staff'],
+char:['the names, contact details, addresses, health details or case notes of people we support, members’, volunteers’ or donors’ details, bank details or passwords','a person we support, a volunteer or a member of staff'],
 trade:['customers’ names, addresses, key safe or alarm codes, bank details, or photos that show who lives there','a customer or a member of staff']};
 function list(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
 function build(){

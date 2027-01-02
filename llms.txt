@@ -33,6 +33,7 @@
 - [AI Safety Cover](https://sonnattai.com/services/ai-safety-cover/): £149 a month
 - [AI advice line](https://sonnattai.com/services/ai-advice-line/): £39 a month
 - [Free AI house rules maker](https://sonnattai.com/ai-house-rules/): free, no sign-up
+- [Free AI scams sheet](https://sonnattai.com/guides/spot-an-ai-scam/): one page to print and share, free, no sign-up
 
 ## Plans
 - [Starter](https://sonnattai.com/plans/starter/): £99 a month plus £199 setup
